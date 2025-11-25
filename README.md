@@ -1,2 +1,9 @@
-# Liver-Cancer-Diagnosis-Using-Stacking-Ensemble-Learning-Independent-Reimplementation
-Complete reimplementation of liver cancer diagnosis using stacking ensemble on gene expression data. Original code unavailable; all code—data prep, feature selection, base and meta learners—developed independently from scratch. Follows paper methodology with original implementation.
+# Liver Cancer Diagnosis with Stacking Ensemble — Independent Reimplementation
+
+## Stacking Ensemble Learning
+
+Stacking combines predictions from diverse base models (KNN, MLP, SVM, RF) using a meta-learner trained on their validation outputs. K-fold cross-validation prevents overfitting by generating reliable meta-features. This approach improves generalization and robustness, especially on noisy, high-dimensional gene expression data, enhancing liver cancer diagnosis accuracy.
+
+## Dataset
+
+The gene expression dataset used is included in the `Dataset/` folder as a CSV file.
